@@ -1,0 +1,73 @@
+{
+  "paper": "\\sum_{i \\in D} b_i x_i \\le L",
+  "link_capacity": 100,
+  "python": "m.addConstr(40*x[0] + 50*x[1] + 50*x[2] <= 100)",
+  "demand": [
+    40,
+    50,
+    60
+  ],
+  "benefits": [
+    4,
+    5,
+    3
+  ],
+  "paper_optimum": 9,
+  "code_optimum": 9,
+  "paper_plans": [
+    "A+B"
+  ],
+  "code_plans": [
+    "A+B"
+  ],
+  "differences": [
+    {
+      "plan": "B+C",
+      "paper_load": 110,
+      "paper_limit": 100,
+      "code_load": 100,
+      "code_limit": 100,
+      "allowed_by": "code"
+    }
+  ],
+  "range_C": [
+    1,
+    8
+  ],
+  "varying_C": {
+    "invalid_winner": {
+      "request": "C",
+      "value": 4,
+      "distance": 1,
+      "paper_score": 9,
+      "code_score": 9,
+      "paper_plans": [
+        "A+B"
+      ],
+      "code_plans": [
+        "A+B",
+        "B+C"
+      ],
+      "invalid": [
+        "B+C"
+      ]
+    },
+    "different_score": {
+      "request": "C",
+      "value": 5,
+      "distance": 2,
+      "paper_score": 9,
+      "code_score": 10,
+      "paper_plans": [
+        "A+B",
+        "A+C"
+      ],
+      "code_plans": [
+        "B+C"
+      ],
+      "invalid": [
+        "B+C"
+      ]
+    }
+  }
+}
